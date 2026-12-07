@@ -1,0 +1,1110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ten Proven Alternatives to Associa-CMC for Dominion Valley’s RFP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+/*
+  Tier 3 · Utilitarian / Deep Research · HOA Governance & Procurement Brief (Updated with Landmarc, Sentry & Keymont)
+  Hero: Answer-first asymmetric split (verdict left, emphasis numeral right)
+  Section order: Hero Verdict → Portfolio Scale Chart → Comparison Matrix → Top 6 Candidate Profiles, Benchmark & Associa Warning → Scale vs. Rating Scatter Plot → Full-Bleed Hybrid Benchmark Band → DVOA RFP & Transition Guardrails → Pull Quote → Sources
+  Fonts: Plus Jakarta Sans (display/h2) · Inter (body) · IBM Plex Mono (table headers, chart ticks, numeric data)
+  Palette: Crisp White (#FFFFFF) · Deep Ink (#0F172A) · Secondary Ink (#334155) · Cobalt Accent (#1D4ED8 / #1E3A8A AAA) · Teal Accent-2 (#0F766E / #115E59 AAA) · Hairline (#CBD5E1)
+  Image radius: 0px (no raster images)
+  Emphasis moment: 2,467 homes / 6 finalists hero numeral
+  Signature element: DPOR Scale vs. Verified Google Rating positioning scatter plot
+  Chart types: Inline SVG horizontal bar chart + inline SVG scatter plot
+*/
+
+:root {
+  --paper: #FFFFFF;
+  --band: #F1F5F9;
+  --ink: #0F172A;
+  --ink2: #334155;
+  --mute: #3F4B5B;
+  --hair: #CBD5E1;
+  --accent: #1D4ED8;
+  --accent-text: #1E3A8A;
+  --accent-2: #0F766E;
+  --accent-2-text: #115E59;
+  --warn-text: #991B1B;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background: var(--paper);
+  color: var(--ink);
+}
+
+.page {
+  padding: 64px clamp(24px, 10.4vw, 112px) 92px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.col-12 { grid-column: 1 / -1; }
+.col-8 { grid-column: span 8; }
+.col-7 { grid-column: span 7; }
+.col-6 { grid-column: span 6; }
+.col-5 { grid-column: span 5; }
+.col-4 { grid-column: span 4; }
+
+.measure {
+  max-width: 68ch;
+}
+
+/* Typography */
+h1, h2, h3 {
+  font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  color: var(--ink);
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.25rem, 3.8vw, 3.25rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+
+h2 {
+  font-size: clamp(1.5rem, 2.2vw, 1.95rem);
+  font-weight: 700;
+  line-height: 1.22;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+  margin-bottom: 18px;
+}
+
+h3 {
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  margin-bottom: 8px;
+}
+
+p {
+  margin: 0 0 16px;
+  color: var(--ink2);
+  font-size: 1rem;
+}
+
+p:last-child {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a:hover {
+  color: var(--accent);
+}
+
+strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.mono {
+  font-family: 'IBM Plex Mono', ui-monospace, monospace;
+  font-size: 0.8125rem;
+}
+
+/* Sections */
+.sec {
+  margin-top: 68px;
+  padding-top: 32px;
+  border-top: 1px solid var(--hair);
+}
+
+/* Hero */
+.hero {
+  padding-bottom: 36px;
+}
+
+.deck {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--ink2);
+  margin-top: 18px;
+  max-width: 66ch;
+}
+
+.verdict-lead {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 2px solid var(--ink);
+}
+
+.verdict-lead p {
+  color: var(--ink);
+  font-size: 1.02rem;
+}
+
+.hero-stat {
+  border-left: 2px solid var(--accent);
+  padding-left: 24px;
+  align-self: end;
+}
+
+.emphasis-num {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(3.25rem, 5.2vw, 4.4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+  color: var(--accent-text);
+  display: block;
+}
+
+.emphasis-caption {
+  margin-top: 10px;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  color: var(--ink2);
+}
+
+.stat-pair {
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--hair);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+.stat-val {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 1.25rem;
+  font-weight: 500;
+  color: var(--ink);
+  display: block;
+  white-space: nowrap;
+}
+
+.stat-desc {
+  font-size: 0.85rem;
+  color: var(--mute);
+  line-height: 1.4;
+}
+
+/* Figures & Charts */
+figure {
+  margin: 0;
+}
+
+.fig-title {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: var(--ink);
+  margin-bottom: 12px;
+  line-height: 1.3;
+}
+
+figcaption {
+  margin-top: 12px;
+  font-size: 0.85rem;
+  color: var(--mute);
+  line-height: 1.5;
+}
+
+svg.chart {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Open Tables */
+.table-wrap {
+  width: 100%;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.92rem;
+}
+
+thead th {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--mute);
+  padding: 10px 12px 12px 0;
+  border-bottom: 2px solid var(--ink);
+  vertical-align: bottom;
+}
+
+tbody td {
+  padding: 14px 12px 14px 0;
+  border-bottom: 1px solid var(--hair);
+  vertical-align: top;
+  color: var(--ink2);
+}
+
+tbody tr.baseline-row td {
+  color: var(--mute);
+  font-style: italic;
+}
+
+.num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.875rem;
+  white-space: nowrap;
+  color: var(--ink);
+}
+
+.rank-num {
+  font-family: 'IBM Plex Mono', monospace;
+  font-weight: 500;
+  color: var(--accent-text);
+  white-space: nowrap;
+}
+
+/* Candidate Profiles (Open Canvas, Hairlines Only) */
+.candidate {
+  padding: 28px 0;
+  border-top: 1px solid var(--hair);
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.candidate:first-of-type {
+  border-top: 2px solid var(--ink);
+}
+
+.cand-head {
+  grid-column: span 4;
+}
+
+.cand-body {
+  grid-column: span 8;
+}
+
+.cand-meta {
+  font-size: 0.9rem;
+  color: var(--mute);
+  margin-top: 8px;
+  line-height: 1.55;
+}
+
+.cand-verdict {
+  font-weight: 600;
+  color: var(--accent-text);
+  font-size: 0.95rem;
+  margin-top: 10px;
+}
+
+.cand-warn {
+  border-top: 2px solid var(--warn-text);
+}
+
+.cand-warn h3,
+.cand-warn .cand-verdict {
+  color: var(--warn-text);
+}
+
+.rfp-probe {
+  margin-top: 12px;
+  padding-left: 14px;
+  border-left: 2px solid var(--hair);
+  font-size: 0.93rem;
+  color: var(--ink);
+}
+
+/* Full-Bleed Band (Max 1) */
+.full-band {
+  margin: 68px calc(-1 * clamp(24px, 10.4vw, 112px)) 0;
+  padding: 48px clamp(24px, 10.4vw, 112px);
+  background: var(--band);
+  border-top: 1px solid var(--hair);
+  border-bottom: 1px solid var(--hair);
+}
+
+.band-cols {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+  margin-top: 24px;
+  padding-top: 24px;
+  border-top: 1px solid var(--hair);
+}
+
+.band-cols h3 {
+  font-size: 1.05rem;
+  color: var(--accent-2-text);
+}
+
+/* Pull Quote */
+.pull-quote {
+  margin-top: 68px;
+  padding: 28px 0 28px 28px;
+  border-left: 3px solid var(--accent);
+}
+
+.pull-quote blockquote {
+  margin: 0;
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.38;
+  color: var(--ink);
+  max-width: 52ch;
+}
+
+.pull-quote p {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  color: var(--mute);
+}
+
+/* Lists */
+.clean-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: item;
+}
+
+.clean-list li {
+  position: relative;
+  padding: 10px 0 10px 32px;
+  border-bottom: 1px solid var(--hair);
+  color: var(--ink2);
+  font-size: 0.93rem;
+}
+
+.clean-list li::before {
+  counter-increment: item;
+  content: counter(item) ".";
+  position: absolute;
+  left: 0;
+  top: 10px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 0.85rem;
+  color: var(--mute);
+}
+
+@media (max-width: 900px) {
+  .col-8, .col-7, .col-6, .col-5, .col-4,
+  .cand-head, .cand-body {
+    grid-column: 1 / -1;
+  }
+  .hero-stat {
+    border-left: none;
+    border-top: 2px solid var(--accent);
+    padding-left: 0;
+    padding-top: 20px;
+  }
+  .band-cols {
+    grid-template-columns: 1fr;
+  }
+}
+</style>
+</head>
+<body>
+<main class="page">
+
+  <!-- HERO: ANSWER-FIRST ASYMMETRIC SPLIT -->
+  <header class="hero grid">
+    <div class="col-8">
+      <h1>Ten Proven Alternatives to Associa-CMC for Dominion Valley’s RFP</h1>
+      <p class="deck">Dominion Valley Owners Association (DVOA) is not a standard portfolio HOA. Replacing Associa Community Management Corporation across 2,467 homes, 2,000+ acres, eight access gates, and an eight-role onsite office requires a Virginia-licensed firm with proven large-scale depth—not a corporate sister company.</p>
+      <div class="verdict-lead">
+        <p><strong>Updated RFP shortlist (top 10):</strong> Invite <strong>FirstService Residential</strong> and <strong>RealManage (Cardinal Management Group)</strong> as your two national enterprise anchors; pair them with <strong>Keymont Community Management</strong>, <strong>Landmarc Real Estate</strong>, <strong>Armstrong Management Services</strong>, and <strong>CMA (Community Management Association)</strong> as Virginia regional/independent challengers; include <strong>Sentry Management</strong> conditionally if its Leesburg office confirms large-scale onsite references; place <strong>SFMC</strong> on review hold pending cleared board references (BBB &ldquo;F&rdquo; rating); and add <strong>Select Community Management</strong> (Prince William local) and <strong>Sequoia Management</strong> (all-inclusive fee model) to complete the field. Keep <strong>Legum &amp; Norman excluded</strong>—it is an Associa subsidiary.</p>
+      </div>
+    </div>
+    <aside class="col-4 hero-stat">
+      <span class="emphasis-num">2,467</span>
+      <p class="emphasis-caption">Homes behind eight gates at <a href="https://dvcchoa.com/page/12941~702152/explore-dominion-valley" target="_blank" rel="noopener noreferrer">Dominion Valley</a>—narrowing 41 DPOR-registered Northern Virginia firms down to 6 vetted non-Associa finalists.</p>
+      <div class="stat-pair">
+        <div>
+          <span class="stat-val">8 pools</span>
+          <span class="stat-desc">7 outdoor plus year-round Waverly Club indoor</span>
+        </div>
+        <div>
+          <span class="stat-val">8 roles</span>
+          <span class="stat-desc">Onsite GM, Ops, Covenants &amp; Rec staff (2 vacant)</span>
+        </div>
+      </div>
+    </aside>
+  </header>
+
+  <!-- SECTION 1: OPERATIONAL REALITY + PORTFOLIO SCALE BAR CHART -->
+  <section class="sec">
+    <div class="grid">
+      <div class="col-4">
+        <h2>Scale Filters Out Most Northern Virginia Firms</h2>
+      </div>
+      <div class="col-8 measure">
+        <p>Virginia’s Department of Professional and Occupational Regulation (DPOR) tracks 1,645 community associations across Fairfax, Prince William, Loudoun, Arlington, and Alexandria, served by 41 specialist management firms (<a href="https://comparehoamanagers.com/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">CompareHOAManagers Northern Virginia</a>). Most operate portfolio-only models where one off-site manager splits time across eight to fifteen smaller neighborhoods.</p>
+        <p>DVOA’s footprint is fundamentally different. Per <a href="https://dvcchoa.com/page/12941~702152/explore-dominion-valley" target="_blank" rel="noopener noreferrer">DVOA’s community profile</a> and <a href="https://dvcchoa.com/page/12941~82654/management-contacts" target="_blank" rel="noopener noreferrer">management directory</a>, the association oversees 26 miles of roads, 30 miles of sidewalks, 12 trails, 600+ streetlights, eight manned and remotely manned gates, and a full onsite management office—currently showing vacancies for both Maintenance Technician and Recreation Manager—while operating separately from the mandatory-membership Dominion Valley Country Club. Any replacement must bring either full onsite HR/recruiting depth or rock-solid in-house financial management for a hybrid model.</p>
+      </div>
+    </div>
+
+    <figure style="margin-top: 36px;">
+      <div class="fig-title">FirstService Residential, SFMC, Sentry, and Landmarc lead DPOR-verified Virginia portfolios</div>
+      <svg class="chart" viewBox="0 0 700 426" role="img" aria-label="Horizontal bar chart comparing Virginia DPOR-registered association counts across top HOA management contenders">
+        <!-- Gridlines -->
+        <line x1="230" y1="20" x2="230" y2="378" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="322" y1="20" x2="322" y2="378" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="414" y1="20" x2="414" y2="378" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="506" y1="20" x2="506" y2="378" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="598" y1="20" x2="598" y2="378" stroke="#E2E8F0" stroke-width="1"/>
+
+        <!-- X-axis ticks (Scale: 0 to 250 -> 230 to 690, 1.84px per association) -->
+        <text x="230" y="400" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">0</text>
+        <text x="322" y="400" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">50</text>
+        <text x="414" y="400" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">100</text>
+        <text x="506" y="400" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">150</text>
+        <text x="598" y="400" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">200</text>
+        <text x="440" y="422" text-anchor="middle" fill="#3F4B5B" font-family="Inter, sans-serif" font-size="13">Verified associations on Virginia DPOR CIC Registry</text>
+
+        <!-- Row 1: FirstService Residential (230 NoVA) -->
+        <text x="218" y="48" text-anchor="end" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">FirstService Residential</text>
+        <rect x="230" y="30" width="423" height="25" fill="#1D4ED8"/>
+        <text x="661" y="47" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500">230</text>
+
+        <!-- Row 2: SFMC (200 NoVA) -->
+        <text x="218" y="92" text-anchor="end" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">SFMC (Manassas)</text>
+        <rect x="230" y="74" width="368" height="25" fill="#1D4ED8"/>
+        <text x="606" y="91" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500">200</text>
+
+        <!-- Row 3: Sentry Management (176 VA statewide) -->
+        <text x="218" y="136" text-anchor="end" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">Sentry Management (VA*)</text>
+        <rect x="230" y="118" width="324" height="25" fill="#1D4ED8"/>
+        <text x="562" y="135" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500">176*</text>
+
+        <!-- Row 4: Landmarc Real Estate (162 VA statewide) -->
+        <text x="218" y="180" text-anchor="end" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">Landmarc Real Estate (VA*)</text>
+        <rect x="230" y="162" width="298" height="25" fill="#0F766E"/>
+        <text x="536" y="179" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500">162*</text>
+
+        <!-- Row 5: RealManage / Cardinal (145 NoVA) -->
+        <text x="218" y="224" text-anchor="end" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">RealManage / Cardinal</text>
+        <rect x="230" y="206" width="267" height="25" fill="#1D4ED8"/>
+        <text x="505" y="223" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500">145</text>
+
+        <!-- Row 6: Associa-CMC Incumbent (137 NoVA) -->
+        <text x="218" y="268" text-anchor="end" fill="#3F4B5B" font-family="Inter, sans-serif" font-size="14" font-style="italic">Associa-CMC (Incumbent)</text>
+        <rect x="230" y="250" width="252" height="25" fill="#94A3B8"/>
+        <text x="490" y="267" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="14">137</text>
+
+        <!-- Row 7: Keymont Community Mgmt (132 NoVA) -->
+        <text x="218" y="312" text-anchor="end" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">Keymont Community Mgmt</text>
+        <rect x="230" y="294" width="243" height="25" fill="#1D4ED8"/>
+        <text x="481" y="311" fill="#0F172A" font-family="IBM Plex Mono, monospace" font-size="14" font-weight="500">132</text>
+
+        <!-- Row 8: Sequoia Management (92 NoVA) -->
+        <text x="218" y="356" text-anchor="end" fill="#334155" font-family="Inter, sans-serif" font-size="14">Sequoia (Fee Benchmark)</text>
+        <rect x="230" y="338" width="169" height="25" fill="#64748B"/>
+        <text x="407" y="355" fill="#334155" font-family="IBM Plex Mono, monospace" font-size="14">92</text>
+      </svg>
+      <figcaption>Association counts from the Virginia DPOR CIC Registry (updated August 24, 2026) via <a href="https://comparehoamanagers.com/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">CompareHOAManagers Northern Virginia</a> and <a href="https://comparehoamanagers.com/virginia/" target="_blank" rel="noopener noreferrer">CompareHOAManagers Virginia</a>. *Sentry Management (176) and Landmarc Real Estate (162) reflect statewide Virginia DPOR counts; all other bars reflect Northern Virginia local totals.</figcaption>
+    </figure>
+  </section>
+
+  <!-- SECTION 2: HEAD-TO-HEAD COMPARISON MATRIX (OPEN TABLE #1) -->
+  <section class="sec">
+    <h2>Side-by-Side Comparison of the Updated RFP Shortlist</h2>
+    <p class="measure" style="margin-bottom: 24px;">All ten ranked candidates are independent of Associa and either hold active Virginia CICM licenses or are flagged for license verification below. The field deliberately spans national enterprise (FirstService, RealManage), regional specialists (Keymont, CMA, Sentry), independents (Landmarc, Armstrong), and local/fee-model alternatives (SFMC, Select/PMI Prince William, Sequoia) to create genuine competitive tension.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Rank</th>
+            <th>Management Company</th>
+            <th>DPOR Portfolio</th>
+            <th>Nearest Office</th>
+            <th>Google Rating</th>
+            <th>Key Credentials &amp; Model</th>
+            <th>Primary Role in DVOA’s RFP</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="rank-num">#1</td>
+            <td><strong><a href="https://www.fsresidential.com/virginia/virginia-areas-we-serve/northern-virginia-property-management/" target="_blank" rel="noopener noreferrer">FirstService Residential</a></strong></td>
+            <td class="num">230 NoVA</td>
+            <td>Fairfax, VA</td>
+            <td class="num">3.9★ (111)</td>
+            <td>Master-Planned division; PCAM bench; Connect™</td>
+            <td>Enterprise benchmark for full onsite replacement</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#2</td>
+            <td><strong><a href="https://realmanage.com/where-we-serve/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">RealManage / Cardinal</a></strong></td>
+            <td class="num">145 NoVA</td>
+            <td>Woodbridge, VA</td>
+            <td class="num">4.0★ (482)</td>
+            <td>WMCCAI Gold Partner; PCAM VA EVP; CiraNet</td>
+            <td>Prince William County roots + national systems</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#3</td>
+            <td><strong><a href="https://keymontcm.com/" target="_blank" rel="noopener noreferrer">Keymont Community Mgmt</a></strong></td>
+            <td class="num">132 NoVA</td>
+            <td>Fairfax, VA</td>
+            <td class="num">4.1★ (301)</td>
+            <td>CAI AAMC®; WMCCAI Silver; full onsite &amp; hybrid</td>
+            <td>Highest-rated NoVA regional + hybrid bidder</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#4</td>
+            <td><strong><a href="https://www.e-landmarc.com/hoa-management/virginia/prince-william-county" target="_blank" rel="noopener noreferrer">Landmarc Real Estate</a></strong></td>
+            <td class="num">162 VA</td>
+            <td>Fredericksburg, VA</td>
+            <td class="num">4.7★ (513)</td>
+            <td>CAI AAMC®; PCAM-led; family-owned; no PE</td>
+            <td>Top-rated VA independent; strong hybrid/accounting bid</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#5</td>
+            <td><strong><a href="https://www.armstrongmanagement.com/" target="_blank" rel="noopener noreferrer">Armstrong Management Services</a></strong></td>
+            <td class="num">Unverified*</td>
+            <td>Fairfax, VA</td>
+            <td class="num">Yelp-positive (33)</td>
+            <td>Long-tenured family-owned NoVA association firm (est. 1968)</td>
+            <td>Established mid-size NoVA alternative; verify master-association depth</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#6</td>
+            <td><strong><a href="https://www.cmacommunities.com/" target="_blank" rel="noopener noreferrer">CMA (Community Management Association)</a></strong></td>
+            <td class="num">Unverified*</td>
+            <td>Herndon, VA</td>
+            <td class="num">Thin public data*</td>
+            <td>Mid-Atlantic community association specialist; CAI-aligned</td>
+            <td>Regional challenger; probe 2,000+ home scale experience</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#7</td>
+            <td><strong><a href="https://www.sentrymgt.com/offices/virginia/" target="_blank" rel="noopener noreferrer">Sentry Management</a></strong></td>
+            <td class="num">176 VA</td>
+            <td>Leesburg / Annandale</td>
+            <td class="num">3.7–4.2★ (346)</td>
+            <td>IREM AMO®; CICM #000101; national onsite service</td>
+            <td>Conditional invite—verify VA onsite references (Trustpilot 1.5★)</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#8</td>
+            <td><strong><a href="http://www.estatesatfairfax.com/contact.htm" target="_blank" rel="noopener noreferrer">SFMC, Inc.</a></strong></td>
+            <td class="num">200 NoVA</td>
+            <td>Manassas, VA</td>
+            <td class="num">1.0★ (12)</td>
+            <td>CAI AAMC®; CICM #000070; local mega-HOAs</td>
+            <td><strong>Review hold</strong>—BBB &ldquo;F&rdquo;; invite only if references clear</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#9</td>
+            <td><strong><a href="https://www.woodbridgepropertymanagementinc.com/manassas-association-management" target="_blank" rel="noopener noreferrer">Select / PMI Prince William</a></strong></td>
+            <td class="num">Boutique*</td>
+            <td>Woodbridge, VA</td>
+            <td class="num">Thin public data*</td>
+            <td>Prince William local; association services arm</td>
+            <td>Local option—invite only if capacity for 2,467 homes is proven</td>
+          </tr>
+          <tr>
+            <td class="rank-num">#10</td>
+            <td><strong><a href="https://www.sequoiamanagement.com/residential-property-services/" target="_blank" rel="noopener noreferrer">Sequoia Management</a></strong></td>
+            <td class="num">92 NoVA</td>
+            <td>Chantilly, VA</td>
+            <td class="num">2.3★ (157)</td>
+            <td>CAI AAMC®; CMCA/PCAM staff; all-inclusive fee</td>
+            <td>Full candidate with all-inclusive pricing; probe responsiveness</td>
+          </tr>
+          <tr class="baseline-row">
+            <td class="num">Base</td>
+            <td><a href="https://comparehoamanagers.com/virginia/companies/community-management-corporation/" target="_blank" rel="noopener noreferrer">Associa-CMC (Current)</a></td>
+            <td class="num">137 NoVA</td>
+            <td>Chantilly, VA</td>
+            <td class="num">4.4★ (949)</td>
+            <td>National parent (Associa); TownSq platform</td>
+            <td>Incumbent baseline (exclude sister firm L&amp;N)</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mono" style="margin-top: 12px; color: var(--mute);">*Entries marked &ldquo;Unverified / Thin public data&rdquo; (Armstrong, CMA, Select/PMI Prince William) lack a verified CompareHOAManagers Google rating; confirm Virginia CICM license status on the DPOR lookup and collect board references before ranking them above any verified firm. SFMC does not meet the 25-verified-review Google rating threshold published on CompareHOAManagers&rsquo; Northern Virginia leaderboard. Note: No Virginia DPOR-licensed HOA firm operates as &ldquo;Keymark&rdquo;&mdash;Keymont Community Management (#3) is the matching Northern Virginia specialist.</p>
+  </section>
+
+  <!-- SECTION 2B: REVIEW SENTIMENT CHECK -->
+  <section class="sec">
+    <h2>2025&ndash;2026 Review Sentiment Check: Praise vs. Red Flags</h2>
+    <p class="measure" style="margin-bottom: 24px;">Ratings shift month to month, so treat the figures below as a December 2026 snapshot (they differ slightly from the main table above, which was captured earlier). Use review sentiment to screen out bad actors and to vet the exact manager who would be assigned to DVOA &mdash; not as a substitute for references from boards of comparable size.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Company &amp; Office</th>
+            <th>Live Google Rating</th>
+            <th>What 2025&ndash;2026 Reviews Praise</th>
+            <th>Key Red Flags &amp; RFP Impact</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Landmarc Real Estate</strong> (Fredericksburg)</td>
+            <td class="num">4.7★ (541)</td>
+            <td>Responsive managers, smooth ARC approvals (including gated golf community Fawn Lake), stormwater/DOT oversight, A+ BBB</td>
+            <td>Rare 2★ condo complaint; verify Fredericksburg distance &amp; 8-person onsite vs. hybrid capacity</td>
+          </tr>
+          <tr>
+            <td><strong>Sentry Management</strong> — Leesburg vs. Annandale</td>
+            <td class="num">4.3★ (143) vs. 3.5★ (178)</td>
+            <td>Leesburg/Loudoun managers praised for quick follow-through (e.g., Villages at Broadlands)</td>
+            <td>Annandale reviews cite delayed replies &amp; common-area neglect; invite via Leesburg only</td>
+          </tr>
+          <tr>
+            <td><strong>RealManage / Cardinal</strong> (Woodbridge)</td>
+            <td class="num">4.0★ (457)</td>
+            <td>Strong onsite managers, smoother board transparency after taking over from prior firms</td>
+            <td>Isolated 1★ complaints over hard-to-reach portfolio reps &amp; bundled resale/reinspection fees. <strong>New December 2026:</strong> the Rhysida ransomware group claimed ~1.84 TB stolen from RealManage in October 2026, with active federal data-breach lawsuits and homeowner reports of poor breach communication; Yelp shows 1.6★ (321) vs. Google 4.0★. Require a full security-incident briefing before scoring — see Non-Negotiable #7</td>
+          </tr>
+          <tr>
+            <td><strong>FirstService Residential</strong> (Fairfax)</td>
+            <td class="num">4.0★ (111)</td>
+            <td>Standout individual GMs and portfolio managers who communicate clearly</td>
+            <td>Polarized reviews: an April 2026 Arlington board president warned to &ldquo;approach with caution,&rdquo; plus manager-turnover complaints</td>
+          </tr>
+          <tr>
+            <td><strong>Keymont Community Mgmt</strong> (Fairfax HQ)</td>
+            <td class="num">4.0★ (276)</td>
+            <td>Proactive financial management and diplomatic individual managers; BBB Accredited (6 complaints/3 yrs, all answered)</td>
+            <td>Rebranded from Gates Hudson; Woodbridge branch is 1.5★ (23) and legacy Gates Hudson listings sit at 1.3&ndash;2.0★ — require Fairfax HQ oversight only</td>
+          </tr>
+          <tr>
+            <td><strong>SFMC, Inc.</strong> (Manassas)</td>
+            <td class="num">1.0★ (12)</td>
+            <td>(No positive Google reviews)</td>
+            <td>Remove from shortlist: F rating on BBB (<a href="https://www.bbb.org/us/va/manassas/profile/association-management/service-first-management-and-consulting-inc-0241-1026560" target="_blank" rel="noopener noreferrer">verified December 2026</a>; unanswered complaints), &ldquo;horrendous&rdquo; response times, and rigid ARC/attorney-letter complaints</td>
+          </tr>
+          <tr class="baseline-row">
+            <td><strong>Armstrong Management</strong> (Fairfax)</td>
+            <td class="num">Yelp-positive (33); Google count unverified</td>
+            <td>Long-tenured board clients describe the best management relationship in decades of HOA service</td>
+            <td>Small public review footprint for a firm of its age—verify directly with 3+ boards of 1,000+ homes</td>
+          </tr>
+          <tr class="baseline-row">
+            <td><strong>CMA (Community Mgmt Association)</strong> (Herndon)</td>
+            <td class="num">Thin public review data</td>
+            <td>Positioned around communication cadence, defined escalation paths, and transition planning per its own board guidance</td>
+            <td>Limited independent review signal—weigh WMCCAI references and manager-tenure data heavily</td>
+          </tr>
+          <tr class="baseline-row">
+            <td><strong>Select / PMI Prince William</strong> (Woodbridge)</td>
+            <td class="num">Thin public review data</td>
+            <td>Local presence in Woodbridge/Manassas/Gainesville/Bristow</td>
+            <td>Boutique scale—confirm it can absorb an 8-person onsite team and 2,467 ledgers before inviting</td>
+          </tr>
+          <tr class="baseline-row">
+            <td><strong>Sequoia Management</strong> (Chantilly)</td>
+            <td class="num">2.3★ (157)</td>
+            <td>All-inclusive fee model (no per-incident charges) and Chantilly proximity (~10 min from DVOA)</td>
+            <td>Low public rating centered on responsiveness—probe current manager tenure and ticket SLAs</td>
+          </tr>
+          <tr class="baseline-row">
+            <td><strong>Associa-CMC (Incumbent)</strong> (Chantilly)</td>
+            <td class="num">4.3★ (986)</td>
+            <td>Individual onsite GMs (e.g., Victory Lakes)</td>
+            <td>Shows that solicited 5★ reviews inflate large-firm averages — use low ratings to screen out bad actors, then vet the exact GM assigned</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="mono" style="margin-top: 12px; color: var(--mute);">Sentiment findings are point-in-time snapshots and should be re-verified the week proposals are scored. SFMC&rsquo;s BBB &ldquo;F&rdquo; rating was independently confirmed in December 2026; if its board references do not contradict the review record, SFMC should be dropped from the invite list despite its Prince William proximity.</p>
+  </section>
+
+  <!-- SECTION 3: DEEP-DIVE CANDIDATE PROFILES -->
+  <section class="sec">
+    <h2>Candidate Breakdown: Strengths, Tradeoffs, and What to Probe</h2>
+    <p class="measure" style="margin-bottom: 28px;">Every firm below holds active Virginia licensing under the Property Owners’ Association Act, but they differ sharply on onsite staffing depth, private-equity ownership, and fee structure. Inviting these six creates true competitive tension across national, regional, independent, and hybrid models.</p>
+
+    <!-- Candidate 1 -->
+    <article class="candidate">
+      <div class="cand-head">
+        <h3>1. FirstService Residential (MidAtlantic)</h3>
+        <div class="cand-meta">Fairfax, VA · 230 NoVA associations · 3.9★ (111 reviews) · CICM #000216</div>
+        <div class="cand-verdict">Best overall enterprise replacement</div>
+      </div>
+      <div class="cand-body">
+        <p>If DVOA’s board wants to replace Associa-CMC’s scale without stepping down in corporate infrastructure, <a href="https://www.fsresidential.com/virginia/virginia-areas-we-serve/northern-virginia-property-management/" target="_blank" rel="noopener noreferrer">FirstService Residential</a> is the clearest one-for-one peer. It is Northern Virginia’s largest community manager (230 local associations on the Virginia DPOR registry), operates a dedicated <a href="https://www.fsresidential.com/corporate/what-we-do/property-management/master-planned-community/" target="_blank" rel="noopener noreferrer">Master-Planned &amp; Lifestyle division</a>, and maintains PCAM-credentialed leadership in Fairfax (<a href="https://www.caionline.org/getmedia/b12cdcc7-4335-48b9-9364-b9ac2372eaaf/community-association-managers-council-candidates-2025.pdf" target="_blank" rel="noopener noreferrer">CAI 2025 Candidates</a>). Its proprietary <a href="https://www.fsresidential.com/virginia/what-we-do/additional-services/technology/" target="_blank" rel="noopener noreferrer">FirstService Residential Connect™</a> platform covers mass resident alerts, architectural tracking, work orders, and mobile inspections.</p>
+        <p><strong>The tradeoff:</strong> As a publicly traded national corporation, FirstService carries the same structural risk as Associa—board satisfaction rises or falls on the individual onsite General Manager assigned, as Northern Virginia boards note on <a href="https://www.reddit.com/r/nova/comments/1pjei13/hoa_property_management_company_recs/" target="_blank" rel="noopener noreferrer">r/nova</a>.</p>
+        <p class="rfp-probe"><strong>Probe in the RFP:</strong> Require resumes of the exact Regional Director and proposed PCAM General Manager, plus a 45-day staffing guarantee for filling DVOA’s vacant Maintenance Technician and Recreation Manager positions.</p>
+      </div>
+    </article>
+
+    <!-- Candidate 2 -->
+    <article class="candidate">
+      <div class="cand-head">
+        <h3>2. RealManage (Cardinal Management Group)</h3>
+        <div class="cand-meta">Woodbridge, VA · 145 NoVA associations · 4.0★ (482 reviews) · WMCCAI Gold</div>
+        <div class="cand-verdict">Best blend of Prince William roots &amp; national tech</div>
+      </div>
+      <div class="cand-body">
+        <p>RealManage’s integration of <a href="https://realmanage.com/where-we-serve/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">Cardinal Management Group</a> created a strong middle ground for Prince William County associations. Cardinal’s flagship office sits on Prince William Parkway in Woodbridge—giving DVOA local county familiarity and PCAM-credentialed Virginia executive leadership (EVP Victoria Garner, CMCA®, AMS®, PCAM®)—backed by RealManage’s 3,500-community national platform and proprietary <a href="https://realmanage.com/where-we-serve/virginia/capital-region-area/" target="_blank" rel="noopener noreferrer">CiraNet</a> financial transparency software. With 4.0★ across 482 Google reviews (<a href="https://comparehoamanagers.com/virginia/companies/cardinal-management-group-llc/" target="_blank" rel="noopener noreferrer">CompareHOAManagers</a>) and <a href="https://www.caidc.org/annual-chapter-partners" target="_blank" rel="noopener noreferrer">WMCCAI Gold Partner</a> standing, it outperforms most large peers on public sentiment.</p>
+        <p><strong>The tradeoff:</strong> Because Cardinal was absorbed into a national parent, boards should verify how much back-office accounting and homeowner customer service remains local in Woodbridge versus routed to centralized national call centers.</p>
+        <p class="rfp-probe"><strong>Probe in the RFP:</strong> Request a live demo of CiraNet’s board financial dashboard and ask for two references from Virginia communities with 1,000+ homes and onsite staff transitioned since the RealManage integration.</p>
+      </div>
+    </article>
+
+    <!-- Candidate 3 -->
+    <article class="candidate">
+      <div class="cand-head">
+        <h3>3. Keymont Community Management, LLC</h3>
+        <div class="cand-meta">Fairfax, VA · 132 NoVA associations · 4.1★ (301 reviews) · CAI AAMC®</div>
+        <div class="cand-verdict">Highest-rated NoVA regional &amp; hybrid-model option</div>
+      </div>
+      <div class="cand-body">
+        <p>Sometimes mistakenly searched as “Keymark” (there is no Virginia DPOR-licensed HOA firm by that name), <a href="https://keymontcm.com/" target="_blank" rel="noopener noreferrer">Keymont Community Management</a> is the standout regional challenger if DVOA wants to escape national-conglomerate rigidity. Operating exclusively in DC, Maryland, and Virginia for over 20 years from Fairfax (<a href="https://profinder.caionline.org/listing/keymont-community-management" target="_blank" rel="noopener noreferrer">CAI ProFinder</a>), Keymont holds CAI’s AAMC® accreditation (<a href="https://www.caidc.org/annual-chapter-partners" target="_blank" rel="noopener noreferrer">WMCCAI Silver Partner</a>) and carries a 4.1★ Google rating across 301 reviews (<a href="https://comparehoamanagers.com/virginia/companies/keymont-community-management-llc/" target="_blank" rel="noopener noreferrer">CompareHOAManagers</a>). Crucially, Keymont explicitly supports both <a href="https://keymontcm.com/hoa-management-woodbridge/" target="_blank" rel="noopener noreferrer">on-site management</a> and <a href="https://keymontcm.com/hoa-financial-management-service/" target="_blank" rel="noopener noreferrer">financial-only management</a> for large-scale developments.</p>
+        <p><strong>The tradeoff:</strong> Keymont does not have the national purchasing pool or massive multi-state HR bench of FirstService or RealManage, so DVOA must confirm its capacity to absorb an eight-person onsite payroll and 2,467-home gate/pool workload.</p>
+        <p class="rfp-probe"><strong>Probe in the RFP:</strong> Ask Keymont to submit two parallel bids—one for full-service onsite management, and a second for financial/administrative management only so the board can benchmark a hybrid self-staffed model.</p>
+      </div>
+    </article>
+
+    <!-- Candidate 4 -->
+    <article class="candidate">
+      <div class="cand-head">
+        <h3>4. Landmarc Real Estate, Inc.</h3>
+        <div class="cand-meta">Fredericksburg, VA · 162 VA associations · 4.7★ (513 reviews) · CAI AAMC®</div>
+        <div class="cand-verdict">Highest-rated independent Virginia firm (no PE)</div>
+      </div>
+      <div class="cand-body">
+        <p>Ranked #1 in public reviews among HOA managers serving Northern Virginia (<a href="https://comparehoamanagers.com/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">4.7★ on CompareHOAManagers</a>; CICM #000184), <a href="https://www.e-landmarc.com/about" target="_blank" rel="noopener noreferrer">Landmarc Real Estate</a> is second-generation, family-owned since 1992 with zero private-equity backing, CAI AAMC® accreditation, PCAM-credentialed executive leadership (Ryan and Gail Fernett), ~6-year average manager tenure, 95%+ client retention, and in-house degreed accountants. Notably, their <a href="https://www.e-landmarc.com/hoa-management/virginia/prince-william-county" target="_blank" rel="noopener noreferrer">Prince William County practice</a> specifically addresses I-66/Route 15 gated 1990s–2000s master-planned communities with aging roads, pools, and separate country club entities—and they charge no add-on fees for compliance letters or ARC application processing (<a href="https://www.e-landmarc.com/hoa-management" target="_blank" rel="noopener noreferrer">Landmarc HOA</a>).</p>
+        <p><strong>The tradeoff:</strong> Landmarc’s headquarters is in Fredericksburg (~50–60 minutes south of Haymarket), and its standard model is portfolio team management with monthly onsite visits rather than running a full-time 8-person onsite office.</p>
+        <p class="rfp-probe"><strong>Probe in the RFP:</strong> Ask upfront how many 2,000+ home full-time onsite-staffed communities Landmarc currently runs—and invite them to bid your <strong>financial-only/hybrid</strong> option alongside any full-service proposal.</p>
+      </div>
+    </article>
+
+    <!-- Candidate 5 -->
+    <article class="candidate">
+      <div class="cand-head">
+        <h3>5. SFMC, Inc. (Service First Management &amp; Consulting)</h3>
+        <div class="cand-meta">Manassas, VA · 200 NoVA associations · CAI AAMC® · CICM #000070</div>
+        <div class="cand-verdict">Closest Prince William County heavyweight</div>
+      </div>
+      <div class="cand-body">
+        <p>Headquartered on Innovation Drive in Manassas—roughly 15 minutes from Dominion Valley—<a href="http://www.estatesatfairfax.com/contact.htm" target="_blank" rel="noopener noreferrer">SFMC, Inc.</a> is the second-largest HOA manager in Northern Virginia with 200 DPOR-registered associations (<a href="https://comparehoamanagers.com/virginia/" target="_blank" rel="noopener noreferrer">CompareHOAManagers VA</a>). SFMC holds CAI’s AAMC® designation (<a href="http://www.fairwoodshoa.org/app/download/7124676065/FWHOA+Approved+Guidelines+2017+-+02-10-18.pdf" target="_blank" rel="noopener noreferrer">Fair Woods HOA Guidelines</a>) and has deep experience in western Prince William and eastern Loudoun master-planned communities, including <a href="https://stoneridgehoa.org/wp-content/uploads/2021/11/EIS_DECEMBER_2021_vFinal_Singles.pdf" target="_blank" rel="noopener noreferrer">Stone Ridge Association</a> and <a href="https://morrisfarmhoa.com/spring-2022-newsletter/" target="_blank" rel="noopener noreferrer">Meadows at Morris Farm</a> in Gainesville.</p>
+        <p><strong>The tradeoff:</strong> SFMC’s core reputation is built on high-volume portfolio management, and local board members on <a href="https://www.reddit.com/r/nova/comments/1pjei13/hoa_property_management_company_recs/" target="_blank" rel="noopener noreferrer">r/nova</a> have cited follow-through and response-time frustrations when managers are stretched across portfolios.</p>
+        <p class="rfp-probe"><strong>Probe in the RFP:</strong> Confirm how many dedicated onsite communities of 1,500+ homes SFMC currently staffs (versus portfolio-only), and write explicit response-time SLAs and escalation paths into any draft contract.</p>
+      </div>
+    </article>
+
+    <!-- Candidate 6 -->
+    <article class="candidate">
+      <div class="cand-head">
+        <h3>6. Sentry Management, Inc.</h3>
+        <div class="cand-meta">Leesburg &amp; Annandale, VA · 176 VA associations · 3.7–4.2★ · IREM AMO®</div>
+        <div class="cand-verdict">National independent—verify VA onsite depth</div>
+      </div>
+      <div class="cand-body">
+        <p>Operating independently since 1975 across 22 states, <a href="https://www.sentrymgt.com/" target="_blank" rel="noopener noreferrer">Sentry Management</a> holds IREM’s AMO® accreditation, manages 176 verified Virginia associations with zero DPOR enforcement actions as of August 2026 (<a href="https://comparehoamanagers.com/virginia/companies/sentry-management-inc/" target="_blank" rel="noopener noreferrer">CompareHOAManagers</a>), and runs two nearby Northern Virginia offices—including a well-rated <a href="https://www.sentrymgt.com/offices/loudoun/" target="_blank" rel="noopener noreferrer">Leesburg/Loudoun branch</a> (4.2–4.3★ across 143 reviews). Nationally, Sentry formally offers dedicated on-site staff sourcing, training, and management alongside AMO-certified accounting.</p>
+        <p><strong>The tradeoff:</strong> Sentry’s Virginia DPOR footprint skews heavily toward portfolio management rather than 2,000+ home gated onsite communities, and local board feedback on <a href="https://www.reddit.com/r/nova/comments/1pjei13/hoa_property_management_company_recs/" target="_blank" rel="noopener noreferrer">r/nova</a> warns of communication friction during management transitions.</p>
+        <p class="rfp-probe"><strong>Probe in the RFP:</strong> Require two active Virginia references from large-scale onsite communities (1,500+ homes) managed out of the Leesburg or Annandale office before advancing Sentry to final board interviews.</p>
+      </div>
+    </article>
+
+    <!-- Pricing Benchmark: Sequoia -->
+    <article class="candidate">
+      <div class="cand-head">
+        <h3>Optional Benchmark: Sequoia Management</h3>
+        <div class="cand-meta">Chantilly, VA · 92 NoVA associations · 2.3★ (157 reviews) · CAI AAMC®</div>
+        <div class="cand-verdict">All-inclusive fee benchmark</div>
+      </div>
+      <div class="cand-body">
+        <p>Locally owned in Chantilly since 1986 (<a href="https://www.sequoiamanagement.com/residential-property-services/" target="_blank" rel="noopener noreferrer">Sequoia Residential</a>), CAI AAMC®-accredited Sequoia bundles account setup, architectural processing, standard printing/copying, and administrative reimbursements into its base fee (<a href="https://caidc.officialbuyersguide.net/Listing.asp?cid=8&city=&country=&PID={14709459-61B6-4345-B332-E95E020010A5}&PRC=30&page=4&PMDSID=CAW-157399&AdListingID=2136878" target="_blank" rel="noopener noreferrer">WMCCAI Directory</a>). Its low public Google rating (2.3★ across 157 reviews per <a href="https://www.sequoiamanagement.com/testimonials/" target="_blank" rel="noopener noreferrer">Google Maps listing data</a>) reflects strict covenant-enforcement friction, but its transparent fee structure remains useful for pressuring national bidders on add-on markups.</p>
+      </div>
+    </article>
+
+    <!-- Critical Warning: Associa Affiliate -->
+    <article class="candidate cand-warn">
+      <div class="cand-head">
+        <h3>Do Not Invite: Legum &amp; Norman</h3>
+        <div class="cand-meta">Falls Church, VA · 3.7★ (608 reviews) · Associa Subsidiary</div>
+        <div class="cand-verdict">Corporate sister company to Associa-CMC</div>
+      </div>
+      <div class="cand-body">
+        <p>Boards in Northern Virginia frequently shortlist <a href="https://www.legumnorman.com/" target="_blank" rel="noopener noreferrer">Legum &amp; Norman</a> because of its large Falls Church footprint and high review volume. Do not make that mistake if DVOA’s goal is to leave Associa: Legum &amp; Norman operates explicitly as <strong>“An Associa® Company”</strong> (<a href="https://www.associaonline.com/branch-locations" target="_blank" rel="noopener noreferrer">Associa Branch Locations</a>). Including it in the RFP gives Associa two bites at the apple under the same corporate parent, software ecosystem, and executive hierarchy.</p>
+      </div>
+    </article>
+  </section>
+
+  <!-- SECTION 4: SIGNATURE VISUAL — SCALE VS SENTIMENT SCATTER PLOT -->
+  <section class="sec">
+    <figure>
+      <div class="fig-title">Landmarc leads on public sentiment while FirstService, Cardinal, Keymont, and Sentry balance scale</div>
+      <svg class="chart" viewBox="0 0 700 430" role="img" aria-label="Scatter plot comparing Virginia DPOR portfolio size on the horizontal axis against public Google review rating on the vertical axis">
+        <!-- Plot area: X from 90 to 650 (Portfolio 60 to 250 -> 560px / 190 = 2.947px per unit) -->
+        <!-- Y from 350 (2.0★) to 40 (4.9★) -> 310px / 2.9 = 106.9px per star -->
+
+        <!-- Horizontal gridlines -->
+        <line x1="90" y1="350" x2="650" y2="350" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="90" y1="297" x2="650" y2="297" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="90" y1="243" x2="650" y2="243" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="90" y1="190" x2="650" y2="190" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="90" y1="136" x2="650" y2="136" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="90" y1="83" x2="650" y2="83" stroke="#E2E8F0" stroke-width="1"/>
+
+        <!-- Vertical gridlines (100, 150, 200, 250) -->
+        <line x1="90" y1="40" x2="90" y2="350" stroke="#CBD5E1" stroke-width="1"/>
+        <line x1="208" y1="40" x2="208" y2="350" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="355" y1="40" x2="355" y2="350" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="503" y1="40" x2="503" y2="350" stroke="#E2E8F0" stroke-width="1"/>
+        <line x1="650" y1="40" x2="650" y2="350" stroke="#E2E8F0" stroke-width="1"/>
+
+        <!-- Prince William County average reference line (3.0★ -> y=243) -->
+        <line x1="90" y1="243" x2="650" y2="243" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="5,5"/>
+        <text x="646" y="235" text-anchor="end" fill="#3F4B5B" font-family="Inter, sans-serif" font-size="12">Prince William avg (3.0★)</text>
+
+        <!-- Y-axis ticks -->
+        <text x="78" y="354" text-anchor="end" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">2.0★</text>
+        <text x="78" y="301" text-anchor="end" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">2.5★</text>
+        <text x="78" y="247" text-anchor="end" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">3.0★</text>
+        <text x="78" y="194" text-anchor="end" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">3.5★</text>
+        <text x="78" y="140" text-anchor="end" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">4.0★</text>
+        <text x="78" y="87" text-anchor="end" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">4.5★</text>
+
+        <!-- X-axis ticks -->
+        <text x="90" y="372" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">60</text>
+        <text x="208" y="372" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">100</text>
+        <text x="355" y="372" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">150</text>
+        <text x="503" y="372" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">200</text>
+        <text x="650" y="372" text-anchor="middle" fill="#3F4B5B" font-family="IBM Plex Mono, monospace" font-size="13">250</text>
+        <text x="370" y="400" text-anchor="middle" fill="#3F4B5B" font-family="Inter, sans-serif" font-size="13">Verified Virginia DPOR associations (NoVA local; Landmarc &amp; Sentry statewide)</text>
+
+        <!-- Data points -->
+        <!-- Landmarc Real Estate: (162 VA, 4.7★) -> x=391, y=61 -->
+        <circle cx="391" cy="61" r="8" fill="#0F766E"/>
+        <text x="405" y="66" text-anchor="start" fill="#115E59" font-family="Inter, sans-serif" font-size="14" font-weight="600">Landmarc Real Estate (4.7★)</text>
+
+        <!-- Associa-CMC (Incumbent): (137, 4.4★) -> x=317, y=93 -->
+        <circle cx="317" cy="93" r="7" fill="#94A3B8" stroke="#475569" stroke-width="1.5"/>
+        <text x="303" y="97" text-anchor="end" fill="#3F4B5B" font-family="Inter, sans-serif" font-size="13" font-style="italic">Associa-CMC (Incumbent)</text>
+
+        <!-- Keymont: (132, 4.1★) -> x=302, y=126 -->
+        <circle cx="302" cy="126" r="8" fill="#1D4ED8"/>
+        <text x="288" y="130" text-anchor="end" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">Keymont</text>
+
+        <!-- RealManage / Cardinal: (145, 4.0★) -> x=341, y=136 -->
+        <circle cx="341" cy="136" r="8" fill="#1D4ED8"/>
+        <line x1="347" y1="143" x2="368" y2="170" stroke="#1D4ED8" stroke-width="1.2"/>
+        <text x="372" y="176" text-anchor="start" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">RealManage / Cardinal</text>
+
+        <!-- Sentry Management: (176 VA, 3.95★ midpoint of 3.7-4.2★) -> x=432, y=142 -->
+        <circle cx="432" cy="142" r="8" fill="#1D4ED8"/>
+        <text x="446" y="146" text-anchor="start" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">Sentry (VA)</text>
+
+        <!-- FirstService Residential: (230, 3.9★) -> x=591, y=147 -->
+        <circle cx="591" cy="147" r="8" fill="#1D4ED8"/>
+        <text x="591" y="128" text-anchor="middle" fill="#0F172A" font-family="Inter, sans-serif" font-size="14" font-weight="600">FirstService Residential</text>
+
+        <!-- Sequoia Management: (92, 2.3★) -> x=184, y=318 -->
+        <circle cx="184" cy="318" r="7" fill="#64748B"/>
+        <text x="198" y="322" text-anchor="start" fill="#334155" font-family="Inter, sans-serif" font-size="14">Sequoia Management</text>
+      </svg>
+      <figcaption>Verified DPOR association counts versus public Google ratings compiled by <a href="https://comparehoamanagers.com/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">CompareHOAManagers</a> and Google Maps (as of late 2026). SFMC (200 associations) is omitted from the vertical axis because it has no verified Google leaderboard rating.</figcaption>
+    </figure>
+  </section>
+
+  <!-- FULL-BLEED BAND: THE HYBRID / SELF-MANAGED BENCHMARK -->
+  <section class="full-band">
+    <h2>Benchmark a Hybrid Model Alongside Full-Service Bids</h2>
+    <p class="measure">At 2,467 homes, Dominion Valley sits right at the scale where several peer Northern Virginia master-planned associations—such as <a href="https://www.southriding.net/" target="_blank" rel="noopener noreferrer">South Riding Proprietary</a>—operate with direct association-employed onsite staff rather than outsourcing the entire payroll to a management company. Requesting a parallel <strong>financial-only / hybrid quote</strong> from <strong>Keymont</strong> and <strong>Landmarc</strong> gives DVOA’s board crucial negotiating leverage against national full-service bids.</p>
+    <div class="band-cols">
+      <div>
+        <h3>Retain Institutional Memory</h3>
+        <p>When DVOA employs its General Manager, Operations Manager, and Covenants staff directly, switching accounting or software vendors in five years no longer triggers a total turnover of the people who know your eight gates, 26 miles of roads, and Waverly Club operations.</p>
+      </div>
+      <div>
+        <h3>Expose Staffing Markups</h3>
+        <p>Full-service contracts typically apply a payroll burden (benefits, workers’ comp, HR overhead, and sometimes an administrative markup) on top of onsite salaries. Comparing a hybrid bid exposes the true cost of outsourcing HR versus managing payroll through a PEO.</p>
+      </div>
+      <div>
+        <h3>Know the Board Tradeoff</h3>
+        <p>Direct employment shifts HR compliance, recruiting, and employment-practices liability insurance onto DVOA’s board. If your board wants turnkey staffing—especially to fill the two currently vacant onsite roles quickly—full-service management remains the safer path.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- SECTION 5: DVOA-SPECIFIC RFP & TRANSITION GUARDRAILS (OPEN TABLE #2) -->
+  <section class="sec">
+    <h2>Seven Non-Negotiables for DVOA’s RFP and 90-Day Transition</h2>
+    <p class="measure" style="margin-bottom: 24px;">As <a href="https://www.gordonjamesrealty.com/resources/knowledge-hub/how-to-build-an-rfp-for-a-community-management-company" target="_blank" rel="noopener noreferrer">HOA procurement specialists note</a>, generic RFPs generate generic bids. Start with a crisp problem statement explaining why DVOA is leaving Associa-CMC, require a mandatory onsite walkthrough of The Waverly Club and gatehouses, and plan for a 60-to-90-day transition window (<a href="https://www.ejfrealestate.com/articles/how-to-switch-hoa-management-companies-a-transition-guide" target="_blank" rel="noopener noreferrer">EJF Real Estate Transition Guide</a>).</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>RFP Focus Area</th>
+            <th>Why It Matters Specifically for DVOA</th>
+            <th>What to Require in Every Proposal</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Onsite Staff Continuity &amp; Vacancies</strong></td>
+            <td>DVOA relies on an 8-person onsite team and currently has open Maintenance Technician and Recreation Manager roles (<a href="https://dvcchoa.com/page/12941~82654/management-contacts" target="_blank" rel="noopener noreferrer">DVOA Contacts</a>).</td>
+            <td>Itemized salary + payroll burden schedule, non-solicitation waivers if retaining current onsite staff, and a 45-day vacancy credit/backfill SLA.</td>
+          </tr>
+          <tr>
+            <td><strong>All-In Fee Transparency</strong></td>
+            <td>Base monthly fees often mask steep ancillary charges for resale packages, collections, ARC reviews, mailings, and portal fees.</td>
+            <td>A standardized total-cost worksheet requiring every possible pass-through, homeowner fee, and administrative reimbursement to be listed—or waived.</td>
+          </tr>
+          <tr>
+            <td><strong>DVOA vs. Country Club Boundary</strong></td>
+            <td>Homeowners pay both DVOA and Dominion Valley Country Club separately (<a href="https://dvcchoa.com/page/12941~702152/explore-dominion-valley" target="_blank" rel="noopener noreferrer">DVOA Profile</a>), creating recurring resident billing and communication confusion.</td>
+            <td>A clear resident communications plan and portal onboarding workflow that distinguishes DVOA assessments, gate credentials, and Waverly Club reservations from Country Club services.</td>
+          </tr>
+          <tr>
+            <td><strong>Associa Affiliate Vendor Audit</strong></td>
+            <td>Existing vendor contracts belong to DVOA, not CMC, except any maintenance or administrative services routed through Associa affiliates (<a href="https://www.ejfrealestate.com/articles/how-to-switch-hoa-management-companies-a-transition-guide" target="_blank" rel="noopener noreferrer">EJF Guide</a>).</td>
+            <td>Disclosure of any vendor rebates, affiliated maintenance subsidiaries, or preferred-vendor markups, plus a written vendor-cutover schedule.</td>
+          </tr>
+          <tr>
+            <td><strong>Records &amp; Financial Transition Audit</strong></td>
+            <td>Moving 2,467 owner ledgers, ARC histories, gate-access databases, and reserve accounts off TownSq/Associa is the highest-risk phase of switching.</td>
+            <td>A week-by-week 60–90 day transition plan, dedicated onboarding manager, bank-account cutover protocol, and independent transition financial review.</td>
+          </tr>
+          <tr>
+            <td><strong>Termination &amp; Auto-Renewal Terms</strong></td>
+            <td>Long lock-ins and automatic evergreen renewals trap boards if the assigned General Manager underperforms.</td>
+            <td>60-day termination for convenience (without penalty after year one), no automatic multi-year rollovers, and explicit data-ownership clauses.</td>
+          </tr>
+          <tr>
+            <td><strong>Data Security &amp; Incident History</strong></td>
+            <td>DVOA would hand any bidder 2,467 owners&rsquo; PII, banking details, and gate-access data. RealManage suffered a claimed ~1.84 TB Rhysida ransomware theft in October 2026 with active federal breach lawsuits — no manager&rsquo;s security posture should be taken on faith.</td>
+            <td>A written description of the October 2026 incident scope and remediation (RealManage specifically), SOC 2 or equivalent third-party security attestation, breach-notification timelines, cyber-liability coverage limits, and who bears notification/credit-monitoring costs. Make this a scored criterion, not a checkbox.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- SECTION 6: BOARD DECISION TOOLKIT -->
+  <section class="sec">
+    <h2>How the Board Should Decide: Scorecard, Process, and Checks</h2>
+    <p class="measure" style="margin-bottom: 24px;">A ten-firm field is for screening, not for awards. Use the matrix above to cut to six invited bidders, then let the scorecard below&mdash;not sales presentations&mdash;drive the selection. Score every criterion 1&ndash;5 from written proposals first; interviews only re-rank the top three.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Scoring Criterion</th>
+            <th>Suggested Weight</th>
+            <th>What a 5 Looks Like</th>
+            <th>What a 1 Looks Like</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Onsite staffing &amp; continuity</strong></td><td class="num">20%</td><td>Named GM and named backups; 45-day vacancy backfill SLA in writing; low manager turnover verifiable via LinkedIn tenure</td><td>&ldquo;Experienced team will be assigned&rdquo;; no names, no SLA</td></tr>
+          <tr><td><strong>Transition plan (60&ndash;90 day)</strong></td><td class="num">15%</td><td>Week-by-week plan with task owners, bank cutover protocol, and first-report dates</td><td>Generic onboarding paragraph</td></tr>
+          <tr><td><strong>All-in fee transparency</strong></td><td class="num">15%</td><td>Every pass-through listed or waived on a standardized worksheet; total 3-year cost computable</td><td>Low base fee with 15+ ancillary charges in exhibits</td></tr>
+          <tr><td><strong>Data security &amp; incident history</strong></td><td class="num">10%</td><td>SOC 2 or equivalent attestation; documented incident response; cyber-liability limits disclosed</td><td>No answer or &ldquo;we take security seriously&rdquo;</td></tr>
+          <tr><td><strong>References &amp; review sentiment</strong></td><td class="num">10%</td><td>3+ board references from 1,000+ home NoVA communities; reviews and references agree</td><td>References inconsistent with public review record</td></tr>
+          <tr><td><strong>NoVA scale &amp; proximity</strong></td><td class="num">10%</td><td>100+ DPOR-licensed NoVA associations; office within 30 minutes of Dominion Valley</td><td>Distant office serving NoVA from out of region</td></tr>
+          <tr><td><strong>Technology &amp; owner portal</strong></td><td class="num">5%</td><td>Modern portal, live demo offered, gate/amenity access integration</td><td>Legacy or proprietary-locked platform</td></tr>
+          <tr><td><strong>Financial controls</strong></td><td class="num">5%</td><td>Independent annual audit support, dual-authorization payments, reserve-study discipline</td><td>Board cannot easily obtain audited statements</td></tr>
+          <tr><td><strong>Termination flexibility</strong></td><td class="num">5%</td><td>60-day termination for convenience after year one; data ownership explicit</td><td>Multi-year auto-renewal with exit penalties</td></tr>
+          <tr><td><strong>Communication cadence</strong></td><td class="num">5%</td><td>Defined response SLAs, monthly board report format, after-hours emergency protocol</td><td>&ldquo;As soon as possible&rdquo; answers</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin-top: 32px;">A Three-Phase Selection Process</h3>
+    <div class="band-cols" style="margin-top: 16px;">
+      <div>
+        <h3>Phase 1 &mdash; Screen (Weeks 1&ndash;2)</h3>
+        <p>Apply the sentiment table and non-negotiables to the ten-firm field. Expected outcome: SFMC drops unless it clears its BBB record; Select/PMI Prince William and CMA confirm they can absorb DVOA&rsquo;s scale or step aside. Result: six invitations.</p>
+      </div>
+      <div>
+        <h3>Phase 2 &mdash; RFP &amp; Written Scoring (Weeks 3&ndash;8)</h3>
+        <p>Issue the RFP with the scorecard attached so bidders know how they will be judged. Score written proposals independently by at least two board members before any site visit; reconcile scores in a single session with the variance discussed.</p>
+      </div>
+      <div>
+        <h3>Phase 3 &mdash; Interviews &amp; References (Weeks 9&ndash;12)</h3>
+        <p>Interview the top three with the exact proposed GM present. Run the reference script below. Then negotiate from the second-best bid&mdash;fee schedules, SLAs, and termination terms are all movable before signature.</p>
+      </div>
+    </div>
+
+    <h3 style="margin-top: 32px;">Reference-Check Script (ask all three references the same questions)</h3>
+    <ol class="clean-list" style="margin-top: 12px;">
+      <li>How many named managers have you had in the last three years, and how were transitions handled?</li>
+      <li>What is your actual experience with after-hours emergencies&mdash;give me a specific incident and response time.</li>
+      <li>Have any fees been charged that were not in the original contract? What was the largest surprise?</li>
+      <li>How accurate and on-time are the monthly financial reports? Have you ever had to request a restatement?</li>
+      <li>Would you rehire this firm today? If not, what would have to change?</li>
+      <li>For RealManage specifically (October 2026 incident): were you affected by the data breach, and how was communication handled?</li>
+    </ol>
+  </section>
+
+  <!-- PULL QUOTE -->
+  <section class="pull-quote">
+    <blockquote>“The corporate logo on the proposal matters far less than the exact General Manager assigned to your office, the payroll burden on your onsite team, and the ancillary fee schedule buried in Exhibit B.”</blockquote>
+    <p>Consistent board consensus across Northern Virginia community associations evaluating transitions off national management firms.</p>
+  </section>
+
+  <!-- SOURCES -->
+  <section class="sec">
+    <h2>Sources</h2>
+    <ol class="clean-list">
+      <li><a href="https://dvcchoa.com/page/12941~702152/explore-dominion-valley" target="_blank" rel="noopener noreferrer">Dominion Valley Owners Association — Explore Dominion Valley</a> (2,467 homes, 2,000+ acres, 8 gates, 8 pools, Waverly Club, and Country Club separation).</li>
+      <li><a href="https://dvcchoa.com/page/12941~82654/management-contacts" target="_blank" rel="noopener noreferrer">Dominion Valley Owners Association — Management Contacts</a> (Associa-CMC corporate details and current 8-role onsite staffing roster).</li>
+      <li><a href="https://comparehoamanagers.com/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">CompareHOAManagers — HOA Management Companies in Northern Virginia</a> and <a href="https://comparehoamanagers.com/virginia/" target="_blank" rel="noopener noreferrer">Virginia Portfolio Leaderboard</a> (Virginia DPOR CIC Registry counts, CICM licenses, and verified Google ratings updated August 24, 2026).</li>
+      <li><a href="https://www.fsresidential.com/virginia/virginia-areas-we-serve/northern-virginia-property-management/" target="_blank" rel="noopener noreferrer">FirstService Residential — Northern Virginia Property Management</a>, <a href="https://www.fsresidential.com/corporate/what-we-do/property-management/master-planned-community/" target="_blank" rel="noopener noreferrer">Master-Planned Division</a>, and <a href="https://www.fsresidential.com/virginia/what-we-do/additional-services/technology/" target="_blank" rel="noopener noreferrer">FirstService Residential Connect™</a>.</li>
+      <li><a href="https://realmanage.com/where-we-serve/virginia/northern-virginia/" target="_blank" rel="noopener noreferrer">RealManage — Northern Virginia (Cardinal Management Group)</a>, <a href="https://realmanage.com/where-we-serve/virginia/capital-region-area/" target="_blank" rel="noopener noreferrer">Capital Region &amp; CiraNet</a>, and <a href="https://comparehoamanagers.com/virginia/companies/cardinal-management-group-llc/" target="_blank" rel="noopener noreferrer">Cardinal Management Group Profile</a>.</li>
+      <li><a href="https://keymontcm.com/" target="_blank" rel="noopener noreferrer">Keymont Community Management</a>, <a href="https://keymontcm.com/hoa-management-woodbridge/" target="_blank" rel="noopener noreferrer">Woodbridge On-Site Services</a>, <a href="https://keymontcm.com/hoa-financial-management-service/" target="_blank" rel="noopener noreferrer">Financial Management Services</a>, and <a href="https://comparehoamanagers.com/virginia/companies/keymont-community-management-llc/" target="_blank" rel="noopener noreferrer">Keymont DPOR Profile</a>.</li>
+      <li><a href="https://www.e-landmarc.com/hoa-management/virginia/prince-william-county" target="_blank" rel="noopener noreferrer">Landmarc Real Estate — Prince William County HOA Management</a>, <a href="https://www.e-landmarc.com/about" target="_blank" rel="noopener noreferrer">About Landmarc (AAMC, PCAM, Family-Owned)</a>, and <a href="https://www.e-landmarc.com/hoa-management" target="_blank" rel="noopener noreferrer">HOA &amp; Community Association Management</a>.</li>
+      <li><a href="http://www.estatesatfairfax.com/contact.htm" target="_blank" rel="noopener noreferrer">SFMC, Inc. Manassas Office Contact</a>, <a href="http://www.fairwoodshoa.org/app/download/7124676065/FWHOA+Approved+Guidelines+2017+-+02-10-18.pdf" target="_blank" rel="noopener noreferrer">Fair Woods HOA Guidelines (SFMC AAMC®)</a>, <a href="https://stoneridgehoa.org/wp-content/uploads/2021/11/EIS_DECEMBER_2021_vFinal_Singles.pdf" target="_blank" rel="noopener noreferrer">Stone Ridge Association</a>, and <a href="https://morrisfarmhoa.com/spring-2022-newsletter/" target="_blank" rel="noopener noreferrer">Meadows at Morris Farm</a>.</li>
+      <li><a href="https://comparehoamanagers.com/virginia/companies/sentry-management-inc/" target="_blank" rel="noopener noreferrer">CompareHOAManagers — Sentry Management, Inc.</a>, <a href="https://www.sentrymgt.com/offices/virginia/" target="_blank" rel="noopener noreferrer">Sentry Virginia Offices</a>, <a href="https://www.sentrymgt.com/offices/loudoun/" target="_blank" rel="noopener noreferrer">Loudoun Office</a>, and <a href="https://www.sentrymgt.com/" target="_blank" rel="noopener noreferrer">Sentry Services</a>.</li>
+      <li><a href="https://caidc.officialbuyersguide.net/Listing.asp?cid=8&city=&country=&PID={14709459-61B6-4345-B332-E95E020010A5}&PRC=30&page=4&PMDSID=CAW-157399&AdListingID=2136878" target="_blank" rel="noopener noreferrer">WMCCAI Service Directory — Sequoia Management Company, Inc., AAMC</a>, <a href="https://www.sequoiamanagement.com/residential-property-services/" target="_blank" rel="noopener noreferrer">Sequoia Residential Services</a>, and <a href="https://www.sequoiamanagement.com/testimonials/" target="_blank" rel="noopener noreferrer">Sequoia Chantilly Listing</a>.</li>
+      <li><a href="https://www.legumnorman.com/" target="_blank" rel="noopener noreferrer">Legum &amp; Norman (An Associa® Company)</a> and <a href="https://www.associaonline.com/branch-locations" target="_blank" rel="noopener noreferrer">Associa Branch Locations</a>.</li>
+      <li><a href="https://www.caidc.org/annual-chapter-partners" target="_blank" rel="noopener noreferrer">Washington Metropolitan Chapter CAI (WMCCAI) — Annual Chapter Partners</a> and <a href="https://www.caionline.org/getmedia/b12cdcc7-4335-48b9-9364-b9ac2372eaaf/community-association-managers-council-candidates-2025.pdf" target="_blank" rel="noopener noreferrer">CAI Community Association Managers Council 2025 Candidates</a>.</li>
+      <li><a href="https://www.reddit.com/r/nova/comments/1pjei13/hoa_property_management_company_recs/" target="_blank" rel="noopener noreferrer">r/nova Board &amp; Resident Discussion — HOA Property Management Company Recommendations</a>.</li>
+      <li><a href="https://www.gordonjamesrealty.com/resources/knowledge-hub/how-to-build-an-rfp-for-a-community-management-company" target="_blank" rel="noopener noreferrer">Gordon James Realty — How to Build an RFP for HOA Management</a> and <a href="https://www.ejfrealestate.com/articles/how-to-switch-hoa-management-companies-a-transition-guide" target="_blank" rel="noopener noreferrer">EJF Real Estate — How to Switch HOA Management Companies (DC/MD/VA Transition Guide)</a>.</li>
+      <li><a href="https://www.southriding.net/" target="_blank" rel="noopener noreferrer">South Riding Proprietary</a> (Northern Virginia large-scale self-managed peer benchmark).</li>
+      <li><a href="https://www.armstrongmanagement.com/" target="_blank" rel="noopener noreferrer">Armstrong Management Services (Fairfax, VA)</a> and <a href="https://m.yelp.com/biz/armstrong-management-services-fairfax-2" target="_blank" rel="noopener noreferrer">Armstrong Yelp reviews (Fairfax)</a>.</li>
+      <li><a href="https://www.cmacommunities.com/" target="_blank" rel="noopener noreferrer">CMA (Community Management Association)</a>, including its published guidance on <a href="https://www.cmacommunities.com/how-to-choose-an-hoa-management-company" target="_blank" rel="noopener noreferrer">choosing an HOA management company</a>.</li>
+      <li><a href="https://www.woodbridgepropertymanagementinc.com/manassas-association-management" target="_blank" rel="noopener noreferrer">PMI Prince William — Manassas Association Management</a> (Woodbridge/Manassas local option).</li>
+      <li><a href="https://settlementinsight.com/realmanage-data-breach-lawsuit" target="_blank" rel="noopener noreferrer">RealManage Data Breach Lawsuit Tracking (October 2026 Rhysida incident)</a> and <a href="https://www.yelp.com/brands/realmanage" target="_blank" rel="noopener noreferrer">RealManage brand-level Yelp reviews</a>.</li>
+      <li><a href="https://www.trustpilot.com/review/www.sentrymgt.com" target="_blank" rel="noopener noreferrer">Sentry Management Trustpilot reviews</a>.</li>
+    </ol>
+  </section>
+
+</main>
+</body>
+</html>
